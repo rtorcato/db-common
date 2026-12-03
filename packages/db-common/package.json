@@ -16,7 +16,11 @@
     "pagination",
     "query",
     "typescript",
-    "utilities"
+    "utilities",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "agent-skills"
   ],
   "type": "module",
   "license": "MIT",

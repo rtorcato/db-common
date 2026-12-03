@@ -9,5 +9,14 @@
   "homepage": "https://docs.torcato.dev/db-common/",
   "repository": "https://github.com/rtorcato/db-common",
   "license": "MIT",
-  "keywords": ["database", "pagination", "query", "typescript"]
+  "keywords": [
+    "database",
+    "pagination",
+    "query",
+    "typescript",
+    "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "agent-skills"
+  ]
 }
