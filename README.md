@@ -38,6 +38,25 @@ npm install @rtorcato/db-common
 yarn add @rtorcato/db-common
 ```
 
+## Use with AI
+
+A skill ships with the package so AI coding tools use db-common the way it's meant to be used.
+
+**Any agent with the [`skills`](https://www.npmjs.com/package/skills) CLI** — install it straight from GitHub, no clone, no package install:
+
+```bash
+npx skills add https://github.com/rtorcato/db-common --skill db-common
+```
+
+**[Claude Code](https://claude.com/claude-code)** — register the marketplace once, then install the plugin:
+
+```bash
+/plugin marketplace add rtorcato/db-common
+/plugin install db-common@db-common
+```
+
+**Other tools (Cursor, Copilot, Codex)** — the package ships an [`AGENTS.md`](https://github.com/rtorcato/db-common/blob/main/packages/db-common/AGENTS.md) with the same rules; agents that read `AGENTS.md` pick it up from `node_modules`, or copy the rules into your project's agent config.
+
 ## Usage
 
 Every helper returns a **plain shape** you feed to your own driver or query
@@ -95,25 +114,6 @@ const rows = await withPage(
 
 Peer dependencies and an example for each adapter are in the
 [Drizzle adapters guide](https://docs.torcato.dev/db-common/docs/guides/drizzle/).
-
-## Use with AI
-
-A skill ships with the package so AI coding tools use db-common the way it's meant to be used.
-
-**Any agent with the [`skills`](https://www.npmjs.com/package/skills) CLI** — install it straight from GitHub, no clone, no package install:
-
-```bash
-npx skills add https://github.com/rtorcato/db-common --skill db-common
-```
-
-**[Claude Code](https://claude.com/claude-code)** — register the marketplace once, then install the plugin:
-
-```bash
-/plugin marketplace add rtorcato/db-common
-/plugin install db-common@db-common
-```
-
-**Other tools (Cursor, Copilot, Codex)** — the package ships an [`AGENTS.md`](https://github.com/rtorcato/db-common/blob/main/packages/db-common/AGENTS.md) with the same rules; agents that read `AGENTS.md` pick it up from `node_modules`, or copy the rules into your project's agent config.
 
 ## Development
 
