@@ -1,5 +1,11 @@
 # @rtorcato/db-common
 
+## 1.7.1
+
+### Patch Changes
+
+- f971f0b: Add `claude-code`, `claude-code-plugin`, `claude-skills` and `agent-skills` to the npm keywords so npm search and skill directories find the bundled skill. The README now shows the skill install commands right after Installation.
+
 ## 1.7.0
 
 ### Minor Changes
