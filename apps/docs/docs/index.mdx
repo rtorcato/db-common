@@ -1,0 +1,52 @@
+---
+title: db-common
+description: Shared, tree-shakeable TypeScript database utilities.
+sidebar_position: 0
+---
+
+import SitePills from '@site/src/components/SitePills'
+import FeatureGrid, { FeatureCard } from '@rtorcato/shared-docs/components/FeatureGrid'
+import NextSteps from '@rtorcato/shared-docs/components/NextSteps'
+
+# db-common
+
+Shared, tree-shakeable TypeScript database utilities.
+
+<SitePills />
+
+<FeatureGrid>
+  <FeatureCard icon="shield-check" title="TypeScript-first">
+    Strict types, generics preserved, JSDoc-rich in your IDE.
+  </FeatureCard>
+  <FeatureCard icon="layers" title="Tree-shakeable">
+    Ships ESM and CommonJS with `sideEffects: false`; bundlers keep only what you import.
+  </FeatureCard>
+  <FeatureCard icon="database" title="Database-agnostic">
+    Small primitives (pagination, query shaping, result mapping) that don't lock you to a single driver.
+  </FeatureCard>
+  <FeatureCard icon="package" title="Zero runtime dependencies">
+    Nothing to install but the package itself.
+  </FeatureCard>
+</FeatureGrid>
+
+:::note Early days
+`db-common` is in active development — the public API is still small and may change
+before `1.0`. See the [milestones](https://github.com/rtorcato/db-common/milestones)
+for what's planned.
+:::
+
+## Quick example
+
+```ts title="paginate.ts"
+import { paginate } from '@rtorcato/db-common'
+
+const { limit, offset } = paginate({ page: 2, size: 25 })
+// → { limit: 25, offset: 25 }
+```
+
+<NextSteps
+  items={[
+    { to: '/docs/guides/installation', title: 'Install it', description: 'Add the package and pick your entry point.', icon: 'terminal' },
+    { to: '/docs/guides/usage', title: 'Usage guide', description: 'Pagination, query shaping and result mapping in practice.', icon: 'book' },
+  ]}
+/>

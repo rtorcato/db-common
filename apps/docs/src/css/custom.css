@@ -1,17 +1,18 @@
 /**
  * db-common — Docusaurus theme.
  *
- * Same structural patterns as the js-common / browser-common themes (Geist
- * font, navy surfaces, custom design tokens) but with a purple accent
- * (#7c3aed light / #a78bfa dark).
+ * Shared tokens and component styling come from shared-docs (_jt-tokens.css,
+ * theme.css). This file sets the site's own purple accent (#7c3aed light /
+ * #a78bfa dark) and the landing page's --db-* tokens.
  */
 
-/* ---------- Fonts ---------- */
-@import url("https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap");
+@import "./_jt-tokens.css";
+@import "./theme.css";
 
 /* ---------- Light (default) ---------- */
 :root {
 	--ifm-color-primary: #7c3aed;
+	--jt-accent: #7c3aed;
 	--ifm-color-primary-dark: #6d28d9;
 	--ifm-color-primary-darker: #6826cd;
 	--ifm-color-primary-darkest: #5b21b6;
@@ -57,6 +58,7 @@
 /* ---------- Dark ---------- */
 [data-theme="dark"] {
 	--ifm-color-primary: #a78bfa;
+	--jt-accent: #a78bfa;
 	--ifm-color-primary-dark: #9168f8;
 	--ifm-color-primary-darker: #875bf7;
 	--ifm-color-primary-darkest: #6d33f4;
