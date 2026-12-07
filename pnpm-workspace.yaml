@@ -8,7 +8,7 @@ allowBuilds:
 
 minimumReleaseAgeExclude:
   - '@rtorcato/repo-tooling'
-  - '@rtorcato/shared-docs@1.20.0'
+  - '@rtorcato/shared-docs@1.21.0'
 
 # Security (#81): Docusaurus 3.10 pins these a major behind their fixes.
 # Drop once @docusaurus/core ships tinypool >=2.1.2 and its webpack plugins
