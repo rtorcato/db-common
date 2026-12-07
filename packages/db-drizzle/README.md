@@ -49,7 +49,8 @@ const rows = await withPage(
 ```
 
 - `toDrizzleWhere(Condition[], cols)` → `SQL | undefined` (`eq`/`ne` on `null`
-  become `IS NULL`/`IS NOT NULL`; `in`/`notIn` → `inArray`/`notInArray`;
+  become `IS NULL`/`IS NOT NULL`; `in`/`notIn` → `inArray`/`notInArray`, which
+  throw at build time on a non-array value, like `between` does on a bad value;
   `between` takes a `[min, max]` pair; `ilike` is Postgres-only).
 - `toDrizzleValues(BulkInsertShape, cols)` → row objects for `.values()` (from
   `pickMany`; `cols` keys must be the table's property names).
@@ -57,7 +58,8 @@ const rows = await withPage(
   `.onConflictDoUpdate()`; throws on an empty `set` (use `.onConflictDoNothing()`).
 - `toDrizzleOrderBy(Sort[], cols)` → `SQL[]` for `.orderBy(...)`.
 - `withPage(qb, Page)` → `qb.limit().offset()`.
-- `toDrizzleCursor(CursorQuery, cols)` → `{ limit, where, orderBy }`.
+- `toDrizzleCursor(CursorQuery, cols)` → `{ limit, where, orderBy }` (applies
+  keyset pagination).
 
 A `cols` map resolves db-common's string column names to real Drizzle columns;
 unknown names throw. Allowlist with db-common's `allow()` first.
