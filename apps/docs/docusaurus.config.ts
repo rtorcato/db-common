@@ -57,21 +57,6 @@ const config = async (): Promise<Config> => ({
 		locales: ['en'],
 	},
 
-	headTags: [
-		{
-			tagName: 'link',
-			attributes: { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
-		},
-		{
-			tagName: 'link',
-			attributes: {
-				rel: 'preconnect',
-				href: 'https://fonts.gstatic.com',
-				crossorigin: 'anonymous',
-			},
-		},
-	],
-
 	presets: [
 		[
 			'classic',
