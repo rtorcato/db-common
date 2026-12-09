@@ -187,7 +187,7 @@ importers:
         version: 21.2.4
       '@rtorcato/repo-tooling':
         specifier: ^6.4.0
-        version: 6.4.0(247d8924953084ba9b38384634ff5c80)
+        version: 6.4.0(b2a0d9f7a15e0f333ddbcb265f342d95)
       husky:
         specifier: ^9.0.0
         version: 9.1.7
@@ -254,7 +254,7 @@ importers:
     devDependencies:
       '@rtorcato/repo-tooling':
         specifier: ^6.4.0
-        version: 6.4.0(247d8924953084ba9b38384634ff5c80)
+        version: 6.4.0(b2a0d9f7a15e0f333ddbcb265f342d95)
       '@size-limit/preset-small-lib':
         specifier: ^14.3.0
         version: 14.3.0(size-limit@14.3.0)
@@ -272,7 +272,7 @@ importers:
         version: 7.0.2
       vitest:
         specifier: ^5.1.1
-        version: 5.1.1(@types/node@26.6.6)(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.6.1)(terser@5.48.0)(tsx@4.23.0)(yaml@2.9.1))
+        version: 5.1.1(@types/node@26.6.6)(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.6.1)(terser@5.51.4)(tsx@4.23.0)(yaml@2.9.1))
 
   packages/db-drizzle:
     dependencies:
@@ -282,7 +282,7 @@ importers:
     devDependencies:
       '@rtorcato/repo-tooling':
         specifier: ^6.4.0
-        version: 6.4.0(247d8924953084ba9b38384634ff5c80)
+        version: 6.4.0(b2a0d9f7a15e0f333ddbcb265f342d95)
       '@types/node':
         specifier: ^26.6.6
         version: 26.6.6
@@ -306,7 +306,7 @@ importers:
         version: 7.0.2
       vitest:
         specifier: ^5.1.1
-        version: 5.1.1(@types/node@26.6.6)(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.6.1)(terser@5.48.0)(tsx@4.23.0)(yaml@2.9.1))
+        version: 5.1.1(@types/node@26.6.6)(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.6.1)(terser@5.51.4)(tsx@4.23.0)(yaml@2.9.1))
 
 packages:
 
@@ -7999,8 +7999,8 @@ packages:
       uglify-js:
         optional: true
 
-  terser@5.48.0:
-    resolution: {integrity: sha512-J/9An6vs9Us6wKRriSFXBWdRZapREHqFzdNUKk0pmu804EMR6dr6winwo7e5JDxN4xahxQsuysyYFwlwj4XN/Q==}
+  terser@5.51.4:
+    resolution: {integrity: sha512-VPi1CkDvCWLGUVIToctNBG+NdHbSXwOPjHJnQ3pdB0XknaldnI76wSkAFOGxV2ZdkzOP5d6gpQ5c58XvDghRvw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -12187,7 +12187,7 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.65.1':
     optional: true
 
-  '@rtorcato/repo-tooling@6.4.0(247d8924953084ba9b38384634ff5c80)':
+  '@rtorcato/repo-tooling@6.4.0(b2a0d9f7a15e0f333ddbcb265f342d95)':
     dependencies:
       chalk: 6.0.1
       commander: 15.0.0
@@ -12215,7 +12215,7 @@ snapshots:
       tslib: 2.8.1
       tsup: 9.0.0(jiti@2.6.1)(postcss@8.5.29)(tsx@4.23.0)(yaml@2.9.1)
       typescript: 7.0.2
-      vitest: 5.1.1(@types/node@26.6.6)(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.6.1)(terser@5.48.0)(tsx@4.23.0)(yaml@2.9.1))
+      vitest: 5.1.1(@types/node@26.6.6)(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.6.1)(terser@5.51.4)(tsx@4.23.0)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
 
@@ -12749,14 +12749,14 @@ snapshots:
 
   '@ungap/structured-clone@1.3.2': {}
 
-  '@vitest/mocker@5.1.1(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.6.1)(terser@5.48.0)(tsx@4.23.0)(yaml@2.9.1))':
+  '@vitest/mocker@5.1.1(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.6.1)(terser@5.51.4)(tsx@4.23.0)(yaml@2.9.1))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.1
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.6.1)(terser@5.48.0)(tsx@4.23.0)(yaml@2.9.1)
+      vite: 8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.6.1)(terser@5.51.4)(tsx@4.23.0)(yaml@2.9.1)
 
   '@vitest/spy@5.1.1': {}
 
@@ -14576,7 +14576,7 @@ snapshots:
       he: 1.2.0
       param-case: 3.0.4
       relateurl: 0.2.7
-      terser: 5.48.0
+      terser: 5.51.4
 
   html-minifier-terser@7.2.0:
     dependencies:
@@ -14586,7 +14586,7 @@ snapshots:
       entities: 4.5.0
       param-case: 3.0.4
       relateurl: 0.2.7
-      terser: 5.48.0
+      terser: 5.51.4
 
   html-tags@3.3.1: {}
 
@@ -15763,7 +15763,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.3.3
-      terser: 5.48.0
+      terser: 5.51.4
       webpack: 5.108.1(clean-css@5.3.3)(cssnano@6.1.2(postcss@8.5.29))(csso@5.0.5)(esbuild@0.28.2)(html-minifier-terser@7.2.0)(lightningcss@1.33.0)(postcss@8.5.29)(uglify-js@3.19.3)
     optionalDependencies:
       clean-css: 5.3.3
@@ -17599,7 +17599,7 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.31
       jest-worker: 27.5.1
       schema-utils: 4.3.3
-      terser: 5.48.0
+      terser: 5.51.4
       webpack: 5.108.1(clean-css@5.3.3)(cssnano@6.1.2(postcss@8.5.29))(csso@5.0.5)(esbuild@0.28.2)(html-minifier-terser@7.2.0)(lightningcss@1.33.0)(postcss@8.5.29)(uglify-js@3.19.3)
     optionalDependencies:
       clean-css: 5.3.3
@@ -17611,7 +17611,7 @@ snapshots:
       postcss: 8.5.29
       uglify-js: 3.19.3
 
-  terser@5.48.0:
+  terser@5.51.4:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.17.0
@@ -17949,7 +17949,7 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.3
 
-  vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.6.1)(terser@5.48.0)(tsx@4.23.0)(yaml@2.9.1):
+  vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.6.1)(terser@5.51.4)(tsx@4.23.0)(yaml@2.9.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -17962,14 +17962,14 @@ snapshots:
       fsevents: 2.3.3
       jiti: 2.6.1
       napi-windows-process-start-time: 0.1.0
-      terser: 5.48.0
+      terser: 5.51.4
       tsx: 4.23.0
       yaml: 2.9.1
 
-  vitest@5.1.1(@types/node@26.6.6)(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.6.1)(terser@5.48.0)(tsx@4.23.0)(yaml@2.9.1)):
+  vitest@5.1.1(@types/node@26.6.6)(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.6.1)(terser@5.51.4)(tsx@4.23.0)(yaml@2.9.1)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.1(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.6.1)(terser@5.48.0)(tsx@4.23.0)(yaml@2.9.1))
+      '@vitest/mocker': 5.1.1(vite@8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.6.1)(terser@5.51.4)(tsx@4.23.0)(yaml@2.9.1))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -17980,7 +17980,7 @@ snapshots:
       tinybench: 6.2.5
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.6.1)(terser@5.48.0)(tsx@4.23.0)(yaml@2.9.1)
+      vite: 8.4.1(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.6.1)(terser@5.51.4)(tsx@4.23.0)(yaml@2.9.1)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 26.6.6
