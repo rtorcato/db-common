@@ -1,0 +1,5 @@
+{
+  "extends": "@rtorcato/repo-tooling/typescript/base",
+  "files": [],
+  "exclude": ["node_modules", "dist", "build"]
+}

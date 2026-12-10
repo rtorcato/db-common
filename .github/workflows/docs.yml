@@ -16,11 +16,11 @@ permissions:
 
 jobs:
   # https://docs.torcato.dev/db-common/
-  # Pinned to a tag, never @main: this job hands over the Cloudflare secrets.
+  # Pinned to a full commit SHA, never @main: this job hands over the Cloudflare secrets.
   cloudflare:
     permissions:
       contents: read
-    uses: rtorcato/repo-tooling/.github/workflows/docs-deploy-cloudflare.yml@v6.1.1
+    uses: rtorcato/repo-tooling/.github/workflows/docs-deploy-cloudflare.yml@863492b9f3b85c60085a8435b372990ffc755b68 # v6.1.1
     with:
       build-filter: '@rtorcato/db-common-docs'
       worker-name: db-common-docs
