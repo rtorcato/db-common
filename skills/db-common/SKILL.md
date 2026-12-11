@@ -39,6 +39,7 @@ where({ status: "active", age: { gte: 18 } });
 //   (eq, ne, gt, gte, lt, lte, in, notIn, like, ilike, isNull, isNotNull, between).
 //   A `null` val is kept — map it to IS NULL. `isNull`/`isNotNull` take a
 //   boolean (`false` inverts); `between` takes a [min, max] pair.
+//   `toDrizzleWhere` throws on an `in`/`notIn` value that isn't an array.
 ```
 
 ## Allowlist columns from request input
@@ -114,6 +115,29 @@ mapRows(rows, { user_id: "id", is_active: ["active", Boolean] });
 ```
 
 Only `undefined` is skipped by `pick`/`pickMany`/`setClause`; `null` is kept as a NULL write.
+
+## Constraint errors (Drizzle, Postgres)
+
+`@rtorcato/db-drizzle` reads the Postgres SQLSTATE from a failed query, so you
+can map constraint errors to HTTP statuses without parsing messages:
+
+```ts
+import { isUniqueViolation, pgErrorCode } from "@rtorcato/db-drizzle";
+
+try {
+  await db.insert(users).values(row);
+} catch (err) {
+  if (isUniqueViolation(err)) return conflict(); // 23505
+  console.error(pgErrorCode(err)); // any other SQLSTATE, or undefined
+  throw err;
+}
+```
+
+- `pgErrorCode(err)` reads `err.code`, then `err.cause.code`, and returns
+  `undefined` when the error carries no SQLSTATE (a dropped connection, say).
+- `isUniqueViolation` (`23505`), `isForeignKeyViolation` (`23503`),
+  `isNotNullViolation` (`23502`) and `isCheckViolation` (`23514`) are shortcuts.
+- Full guide: <https://docs.torcato.dev/db-common/docs/guides/drizzle/>.
 
 ## Constraints
 
