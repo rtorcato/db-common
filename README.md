@@ -112,6 +112,10 @@ const rows = await withPage(
 )
 ```
 
+It also reads Postgres constraint errors: `pgErrorCode(err)` returns the
+SQLSTATE of a failed query, and `isUniqueViolation`, `isForeignKeyViolation`,
+`isNotNullViolation` and `isCheckViolation` are shortcuts for the common codes.
+
 Peer dependencies and an example for each adapter are in the
 [Drizzle adapters guide](https://docs.torcato.dev/db-common/docs/guides/drizzle/).
 
