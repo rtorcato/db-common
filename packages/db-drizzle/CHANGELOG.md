@@ -1,5 +1,11 @@
 # @rtorcato/db-drizzle
 
+## 0.3.0
+
+### Minor Changes
+
+- 1106013: Add `pgErrorCode(err)` to read the Postgres SQLSTATE from a Drizzle error (`err.code`, then `err.cause.code`), plus `isUniqueViolation`, `isForeignKeyViolation`, `isNotNullViolation` and `isCheckViolation`. Works for node-postgres and PGlite alike.
+
 ## 0.2.0
 
 ### Minor Changes
