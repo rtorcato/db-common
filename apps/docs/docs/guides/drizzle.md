@@ -152,6 +152,31 @@ export const users = pgTable('users', {
 })
 ```
 
+## Constraint errors: `pgErrorCode`
+
+Drizzle wraps the driver error, so the Postgres SQLSTATE sits on `err.cause.code`
+for a Drizzle query and on `err.code` for a raw driver error. `pgErrorCode`
+reads whichever is there (walking `cause` a few levels) and returns the code, or
+`undefined` when the error carries none, such as a dropped connection. It works
+for node-postgres and PGlite alike.
+
+`isUniqueViolation` (`23505`), `isForeignKeyViolation` (`23503`),
+`isNotNullViolation` (`23502`) and `isCheckViolation` (`23514`) are shortcuts for
+the codes apps usually map to an HTTP status.
+
+```ts
+import { isForeignKeyViolation, isUniqueViolation, pgErrorCode } from '@rtorcato/db-drizzle'
+
+try {
+  await db.insert(users).values(row)
+} catch (err) {
+  if (isUniqueViolation(err)) return reply.code(409).send({ error: 'email taken' })
+  if (isForeignKeyViolation(err)) return reply.code(422).send({ error: 'unknown parent' })
+  console.error(pgErrorCode(err)) // any other SQLSTATE, e.g. '42P01'
+  throw err
+}
+```
+
 ## Connection: `createDb`
 
 A node-postgres pool plus a Drizzle instance over it, from a connection string

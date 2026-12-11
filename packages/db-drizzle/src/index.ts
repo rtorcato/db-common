@@ -10,3 +10,10 @@ export { type ColumnMapRow, toDrizzleOnConflict, toDrizzleValues } from './write
 export { withPage } from './paginate.js'
 export { type DrizzleCursor, toDrizzleCursor } from './cursor.js'
 export { id, timestamps } from './schema.js'
+export {
+	isCheckViolation,
+	isForeignKeyViolation,
+	isNotNullViolation,
+	isUniqueViolation,
+	pgErrorCode,
+} from './errors.js'

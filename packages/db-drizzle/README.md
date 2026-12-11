@@ -61,6 +61,12 @@ const rows = await withPage(
 - `toDrizzleCursor(CursorQuery, cols)` → `{ limit, where, orderBy }` (applies
   keyset pagination).
 
+- `pgErrorCode(err)` → the Postgres SQLSTATE (`'23505'`, ...) of a failed query,
+  or `undefined`. Reads `err.code`, then `err.cause.code` (where Drizzle puts the
+  driver error), for node-postgres and PGlite alike. `isUniqueViolation`,
+  `isForeignKeyViolation`, `isNotNullViolation` and `isCheckViolation` are
+  shortcuts for `23505`, `23503`, `23502` and `23514`.
+
 A `cols` map resolves db-common's string column names to real Drizzle columns;
 unknown names throw. Allowlist with db-common's `allow()` first.
 
