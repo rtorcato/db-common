@@ -61,8 +61,6 @@ jobs:
             node_modules
             packages/*/node_modules
           key: ${{ steps.cache-key.outputs.key }}
-          restore-keys: |
-            ${{ runner.os }}-pnpm-
 
       - name: 📦 Install dependencies
         run: pnpm install --frozen-lockfile
