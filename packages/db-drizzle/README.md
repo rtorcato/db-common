@@ -78,6 +78,8 @@ import { pgConfig } from '@rtorcato/db-drizzle/config'      // needs `drizzle-ki
 import { id, timestamps } from '@rtorcato/db-drizzle'       // column conventions
 ```
 
-- `createDb(url | PoolConfig, schema?)` → `{ db, pool }` (node-postgres).
+- `createDb(url | PoolConfig, schema?)` → `{ db, pool }` (node-postgres). A
+  dropped connection does not end the process: the pool logs it and opens a new
+  one on the next query.
 - `pgConfig({ schema, url, out? })` → a `drizzle.config.ts` default.
 - `id()`, `timestamps()` → reusable `pgTable` column conventions.

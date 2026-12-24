@@ -183,6 +183,10 @@ A node-postgres pool plus a Drizzle instance over it, from a connection string
 or a `pg` `PoolConfig`. It lives on its own subpath so apps that don't use it
 don't need `pg`. It returns both so you can `pool.end()` on shutdown.
 
+A dropped connection (a restart, a failover, a network drop) does not end the
+process. An idle one is logged and replaced on the next query; one in use, as in
+a transaction, fails that query for its caller.
+
 ```ts
 import { createDb } from '@rtorcato/db-drizzle/connection'
 import * as schema from './schema'
