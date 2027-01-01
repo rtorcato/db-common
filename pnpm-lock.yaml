@@ -222,8 +222,8 @@ importers:
         specifier: ^3.1.0
         version: 3.1.1(@types/react@19.3.0)(react@19.3.1)
       '@rtorcato/shared-docs':
-        specifier: ^1.21.0
-        version: 1.21.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^1.23.1
+        version: 1.23.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       clsx:
         specifier: ^2.1.1
         version: 2.1.1
@@ -3182,8 +3182,8 @@ packages:
       vitest:
         optional: true
 
-  '@rtorcato/shared-docs@1.21.0':
-    resolution: {integrity: sha512-oFX2T05PT6EX96oV77q8OvhENbBR21hFmRfPASaiShxttyU/h4BBZCvMft1j43RBG1/N0fKOqlppR1YWWsvmiA==}
+  '@rtorcato/shared-docs@1.23.1':
+    resolution: {integrity: sha512-5KIfLnk+uJgk0d+CEAnl7fMJEfOOq8Uw1bPk3XSCkwsHCUJ0eiQFecGFrsFIHQ0uBQM03+N5Asqbfb1zZrG2VA==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -12134,7 +12134,7 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@rtorcato/shared-docs@1.21.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rtorcato/shared-docs@1.23.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     optionalDependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
