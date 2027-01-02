@@ -1,5 +1,11 @@
 # @rtorcato/db-drizzle
 
+## 0.3.2
+
+### Patch Changes
+
+- 88802a0: `pgErrorCode` no longer returns five-character Node system codes such as `EPIPE`, `EPERM` or `EBUSY` as if they were SQLSTATEs.
+
 ## 0.3.1
 
 ### Patch Changes
