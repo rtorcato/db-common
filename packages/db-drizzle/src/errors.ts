@@ -5,9 +5,10 @@ const FOREIGN_KEY_VIOLATION = '23503'
 const UNIQUE_VIOLATION = '23505'
 const CHECK_VIOLATION = '23514'
 
-// A SQLSTATE is exactly five digits or uppercase letters. Anchoring on that
-// keeps Node system errors (`ECONNREFUSED`, ...) from being read as one.
-const SQLSTATE = /^[0-9A-Z]{5}$/
+// A SQLSTATE is exactly five digits or uppercase letters. Some Node system codes
+// fit that too (`EPIPE`, `EPERM`, `EBUSY`, `E2BIG`), so reject them: no Postgres
+// code is `E` plus four letters.
+const SQLSTATE = /^(?!E[A-Z]{4}$|E2BIG$)[0-9A-Z]{5}$/
 
 // Drizzle nests the driver error one level down; allow a few more for apps that
 // wrap it again, and stop there so a cyclic `cause` can't loop.
