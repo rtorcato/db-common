@@ -137,6 +137,13 @@ describe('pgErrorCode', () => {
 		expect(pgErrorCode({ code: '2350a' })).toBeUndefined()
 	})
 
+	it('ignores five-character Node system codes', () => {
+		for (const code of ['EPIPE', 'EPERM', 'EBUSY', 'E2BIG']) {
+			expect(pgErrorCode(Object.assign(new Error(code), { code }))).toBeUndefined()
+		}
+		expect(pgErrorCode({ code: 'EPIPE', cause: { code: '23505' } })).toBe('23505')
+	})
+
 	it('returns undefined for non-errors and errors without a code', () => {
 		for (const value of [undefined, null, 'boom', 42, {}, new Error('plain')]) {
 			expect(pgErrorCode(value)).toBeUndefined()
