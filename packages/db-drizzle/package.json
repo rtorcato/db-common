@@ -37,17 +37,17 @@
     }
   },
   "devDependencies": {
-    "@electric-sql/pglite": "^0.6.3",
-    "@electric-sql/pglite-socket": "^0.3.3",
-    "@rtorcato/repo-tooling": "^6.4.0",
-    "@types/node": "^26.6.6",
+    "@electric-sql/pglite": "^0.6.4",
+    "@electric-sql/pglite-socket": "^0.3.5",
+    "@rtorcato/repo-tooling": "^6.7.2",
+    "@types/node": "^26.6.12",
     "@types/pg": "^8.23.1",
     "drizzle-kit": "^0.31.11",
     "drizzle-orm": "^0.45.4",
     "pg": "^8.23.1",
     "tsup": "^9.0.0",
-    "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   },
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
